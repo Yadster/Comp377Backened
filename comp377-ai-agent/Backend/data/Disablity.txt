@@ -1,0 +1,674 @@
+The Ontario Human Rights Commission (OHRC) has recognized for some time that, despite a highly regulated and complex education framework designed to address the “special needs” of students, students with disabilities continue to face obstacles in their attempts to access educational services in Ontario. “Disability” continues to be the most often cited ground of discrimination under the Code in human rights claims made to the Human Rights Tribunal of Ontario (HRTO), with significant systemic issues being raised in disability and education claims. Statistics Canada reports that Ontarians with disabilities continue to have lower educational achievement levels, a higher unemployment rate, and are more likely to have low income than people without disabilities.
+
+While there have been some significant gains for people with disabilities in recent years, it is clear that students with disabilities continue to experience difficulties accessing services at all levels of Ontario’s education system. Ongoing barriers include:
+
+ineffective communication to parents and students about their right to accommodation, and their right to be free from discrimination and harassment in education
+inadequate training for education providers on disability-related issues, and the duty to accommodate students with disabilities
+insufficient resources and supports in the classroom
+long waiting lists for assessments
+negative attitudes and stereotypes
+physical inaccessibility
+inappropriate requests for medical information
+ineffective dispute resolution processes
+outright denial of disability-related accommodations.
+A student’s experience may be further complicated when discrimination based on disability intersects with discrimination based on other grounds under the Code, such as race, sex, sexual orientation, age or another type of disability, etc. People with disabilities are also more likely to have low incomes than people without disabilities, and many people live in chronic poverty. A student’s experience with low income may be highly relevant to understanding the impact of discrimination on a student with a disability, and this may result in specific experiences of discrimination.
+
+Students with disabilities are a diverse group, and experience disability, impairment and societal barriers in many different ways. Disabilities are often “invisible” and episodic, with people sometimes experiencing periods of wellness and periods of disability. All students with disabilities have the same rights to equal opportunities under the Code, whether their disabilities are visible or not.
+-----------------------------------------------------
+Education is vitally important to a person’s personal, social and academic development. Achieving one’s education potential affects a person’s ability to take part in the labour market, realize their full potential, live independently, and participate meaningfully in society. A positive experience in elementary and secondary school increases a person’s chances of going on to post-secondary education. Having post-secondary education is becoming increasingly important to a person’s ability to attain a decent standard of living. Employment and Social Development Canada projects that two-thirds of job openings from 2011-2020 will be in occupations that generally require post-secondary education.[1]
+
+School is the place where most children have their first interaction with a government institution or system. What students learn and experience in school will shape their perceptions – and expectations – of all other government systems. If students get the right start, they will learn to respect and support one another. They will feel included and see other government systems as supports, not barriers. Getting the wrong start in education can predispose children to think government systems and social services do not serve their interests, or even that they are designed specifically to entrench power and privilege, and maintain the status quo. This can lead to broader mistrust, suspicion, and exclusion from society.
+The Policy on accessible education for students with disabilities, 2018 updates the 2004 Guidelines on accessible education to take into account current social science research, case law developments, legislation and international human rights obligations.[11] The OHRC has maintained its policy positions in key areas, including:
+
+a definition of disability that recognizes the impact of “social handicapping”
+an emphasis on accommodations that promote integration and full participation
+recognition of the central importance of inclusive design in the education context
+recognition that students with disabilities are individuals first, and should be considered, assessed and accommodated on an individual basis
+acknowledgement of the unique ways in which students who identify by the ground of disability, along with one or more additional Code grounds (e.g. race, ancestry, sex, sexual orientation, etc.) may experience discrimination (i.e. the concept of “intersectionality”)
+the principle that accommodation is a responsibility shared by all parties to the process
+a reaffirmation of the high standard of undue hardship.
+This policy also addresses new and emerging issues in the area of disability and education, including:
+
+the impact of ableism on the delivery of education and on the experiences of students with disabilities
+the evolving legal definition of disability, and its implications for education providers
+the duty of education providers, in certain circumstances, to inquire into whether a student has needs related to a disability, and to offer assistance and accommodation, even if the student has not made a specific accommodation request
+the type of medical/healthcare information that can be requested by education providers and should be provided by students to support an accommodation request.
+It is the OHRC’s intention that the Policy on accessible education for students with disabilities, 2018 will help education providers recognize and fulfil their obligations under the Code, design their facilities, policies and procedures more inclusively, respond appropriately and in a timely way to accommodation requests, and effectively address complaints related to disability. The policy can also help students and their families understand their rights and responsibilities under the Code, clarify what it means to take part appropriately in the accommodation process, and know where to find further resources.
+---------------------------------------------
+The term “disability” [42] covers a broad range and degree of conditions. A disability may have been present at birth, caused by an accident, or developed over time. Section 10 of the Code defines “disability” as:
+
+any degree of physical disability, infirmity, malformation or disfigurement that is caused by bodily injury, birth defect or illness and, without limiting the generality of the foregoing, includes diabetes mellitus, epilepsy, a brain injury, any degree of paralysis, amputation, lack of physical co-ordination, blindness or visual impediment, deafness or hearing impediment, muteness or speech impediment, or physical reliance on a guide dog or other animal or on a wheelchair or other remedial appliance or device,
+a condition of mental impairment or a developmental disability,
+a learning disability, or a dysfunction in one or more of the processes involved in understanding or using symbols or spoken language,
+a mental disorder, or
+an injury or disability for which benefits were claimed or received under the insurance plan established under the Workplace Safety and Insurance Act, 1997.
+“Disability” includes both present and past conditions, as well as a subjective component, namely, one based on perception of disability.[43] It is the OHRC’s position that anticipated disabilities are also covered by the Code.[44] This would apply where a student does not currently have a disability, but they are treated adversely because of a perception that they will eventually develop a disability, become a burden, pose a risk, and/or require accommodation. The focus should always be on the current abilities of a student and the situation’s current risks rather than on limitations or risks that may or may not arise in the future.[45]
+
+Although sections 10(a) to (e) of the Code set out various types of conditions, it is clear that they are merely illustrative and not exhaustive. It is also a principle of human rights law that the Code be given a broad, purposive and contextual interpretation to advance the goal of eliminating discrimination. [46]
+
+A disability may be the result of combinations of impairments and environmental barriers, such as attitudinal barriers, inaccessible information, an inaccessible built environment or other barriers that affect a student’s full participation in the educational context.
+------------------------------------------------------
+An “ableist” belief system often underlies negative attitudes, stereotypes[59] and stigma[60] toward students with disabilities. “Ableism” refers to attitudes in society that devalue and limit the potential of people with disabilities. According to the Law Commission of Ontario:
+
+[Ableism] may be defined as a belief system, analogous to racism, sexism or ageism, that sees persons with disabilities as being less worthy of respect and consideration, less able to contribute and participate, or of less inherent value than others. Ableism may be conscious or unconscious, and may be embedded in institutions, systems or the broader culture of a society. It can limit the opportunities of persons with disabilities and reduce their inclusion in the life of their communities.[61]
+
+Ableist attitudes are often premised on the view that disability is an “anomaly to normalcy,” rather than an inherent and expected variation in the human condition.[62] A great deal of discrimination faced by students with disabilities is underpinned by social constructs of “normality” which in turn tend to reinforce obstacles to integration rather than encourage ways to ensure full participation.[63]
+
+“Everyone has a different normal. I used to think I was dumb and stupid but now I don’t think that anymore.” – Anonymous, Student[64]
+
+The belief that disability is an abnormality has been used to rationalize the exclusion, neglect, abuse and exploitation of people with disabilities in various different contexts. It may also inform paternalistic and patronizing behaviour toward students with disabilities.
+
+Discrimination against people with disabilities is often linked to prejudicial attitudes,[65] negative stereotyping, and the overall stigma surrounding disability. All of these concepts are interrelated. For example, stereotyping, prejudice and stigma can lead to discrimination. The stigma surrounding disability can also be an effect of discrimination, ignorance, stereotyping and prejudice.
+
+In its own consultations with people with disabilities, the Law Commission of Ontario reported:
+
+…many participants talked about the suspicion and often contempt with which persons with disabilities are treated when seeking services and supports. Services which are designed to assist persons with disabilities in meeting their basic needs or improving their autonomy, independence and participation may in practice be implemented through an adversarial mindset, which assumes that those seeking services are attempting “to game” the system, or obtain benefits to which they are not entitled. This is particularly the case for persons with disabilities who are also poor.[66]
+
+Students with disabilities may be perceived to be a “burden” on the educational system, teachers, instructors, fellow students, etc. Students with disabilities at the post-secondary level may be stereotyped as “child-like” and unable to make decisions in their own best interests. Where stigma, negative attitudes and stereotyping result in discrimination, they will contravene the Code.
+
+Education providers have a legal obligation under the Code to not discriminate against students with disabilities, and to eliminate discrimination when it happens. These obligations apply in situations where discrimination is direct and the result of a person’s internal stereotypes or prejudices. They also apply when discrimination is indirect and may exist within and across educational institutions because of laws, policies and unconscious practices.
+
+Stigma, negative attitudes and stereotypes can lead to inaccurate assessments of students’ personal characteristics. They may lead educational institutions to develop policies, procedures and decision-making practices that exclude or marginalize students with disabilities. They can also create barriers for students with disabilities, with some students not feeling welcome or included in class activities, or social situations at school.
+
+Example: A university professor asked a Deaf student to sit at the back of the lecture hall, so that his interpreter didn’t distract the other students. The student was also told that he will not have interpreters in the “real world” so why should he get to have one at university.[67]
+
+Education providers must take steps to make sure that negative attitudes, stereotypes and stigma do not result in discriminatory behaviour toward or treatment of students with disabilities.
+
+Example: A university arranges sensitivity training for all faculty and academic staff on issues facing students with learning disabilities. The training focuses on creating greater awareness of different learning needs and addressing misperceptions and misinformation which in themselves can create barriers to equal access to educational services.
+
+After conducting a consultation with students and their families, Ontario’s Provincial Advocate for Children and Youth reported: “Students with learning disabilities told us that no one explained their ‘learning disability’ to them so they never understood that their way of learning was different from their peers. Without this awareness they just felt that something was ‘wrong’ with them or they found themselves isolated from their peers and felt ‘stupid.’ This fear of being ‘different’ became a cause of failure on its own as they struggled with why it took them longer to learn when their peers seem to learn so easily.” [68]
+
+----------------------------------------
+Part of creating a welcoming learning environment involves being sensitive to the many ways a student’s disability might manifest and the unique needs that may arise as a result. Some types of disabilities are not apparent to the average onlooker. This can be because of the nature of the specific disability in question: it may be episodic, its effects may not be visible, or it may not manifest consistently in all environments.
+
+Other disabilities may become apparent based on the nature of the interaction, such as when there is a need for oral communication with a student who has hearing loss or a speech and language disability, or there is a need for written communication with someone who has dyslexia. A disability might reveal itself over time through extended interaction. It might only become known when a disability accommodation is requested, or the disability might remain “non-evident” because the student chooses not to divulge it for personal reasons.
+
+Example: A young woman receives a breast cancer diagnosis in the middle of her spring semester at university. Because she is able to arrange her treatments so that they occur over the summer break, she does not require any academic accommodation and does not disclose her medical condition to anyone at the university.
+
+In other cases, disclosing a disability may not be necessary because the disability may not have an impact upon a student’s study. This will especially be the case where educational institutions have designed their technology structures, curricula, programs and services inclusively, and adaptation or modification to meet the needs of students with disabilities is therefore unnecessary.[69]
+
+Other examples of non-evident disabilities include mental health disabilities, learning disabilities, chronic fatigue syndrome, environmental sensitivities, diabetes, anaphylaxis and epilepsy.
+
+Students with non-evident disabilities often face unique challenges in the education system. Because these disabilities are not “seen,” many of them are not well understood in society. This can lead to behaviour based on misinformation and ignorance, and may lead to a student’s disability being mislabeled and misunderstood.
+
+Example: People who are deaf, deafened or hard of hearing are often misperceived as having mental health disabilities, even where this is not the case.[70]
+
+For some students, requesting an accommodation may be especially difficult if a teacher or professor doubts the authenticity of the request because they cannot “see” it.[71]
+
+Sensitivity and informed understanding on the part of educators, school staff, and fellow students can combat stereotypes, stigma and prejudice, all of which can have a discriminatory effect on students with non-evident disabilities.
+---------------------------------------------
+Mental health disability is a form of non-evident disability that raises unique issues in the educational context.[72] Students with mental health disabilities and addictions may face a high degree of stigmatization and significant barriers. Stigmatization can foster a climate that exacerbates stress, and may trigger or worsen the student’s condition. It may also mean that someone who has a problem and needs help may not seek it, for fear of being treated negatively. Much misinformation continues to exist about mental illness and too often people with mental health disabilities and addictions are labelled and judged according to inaccurate preconceptions and assumptions. Rules, preconditions, policies or practices that treat students with mental health disabilities and addictions differently from other people with disabilities may be discriminatory on their face.
+--------------------------------------------
+The United Nations’ Committee on the Rights of Persons with Disabilities has expressed its support of UDL. It has encouraged States Parties to the CRPD to adopt the universal design for learning approach, which consists of a set of principles providing teachers and other staff with a structure for creating adaptable learning environments and developing instruction to meet the diverse needs of all learners.
+
+Universal Design for Learning recognizes that each student learns in a unique way and involves:
+
+developing flexible ways to learn
+creating an engaging classroom environment
+maintaining high expectations for all students while allowing for multiple ways to meet expectations
+empowering teachers to think differently about their own teaching
+focusing on educational outcomes for all, including persons with disabilities.
+Curricula must be conceived, designed and implemented in a way that meets and adjusts to the requirements of every student, and provides appropriate educational responses. Standardized assessments must be replaced with flexible and multiple forms of assessments and the recognition of individual progress towards broad goals that provide alternative routes for learning.[165]
+
+Education providers will likely find that inclusive design choices and barrier removal make practical sense and will benefit large numbers of the school community.
+
+Example: A university makes its lecture content available via podcast. In addition to benefiting students with disabilities who use adaptive technologies to access course content, this delivery method also benefits students with learning disabilities, students whose first language is not English, and students who are unable to attend the lecture in person due to family status obligations. The podcasts also provide useful study tools for students with a range of learning styles and preferences, in preparation for exams, etc.
+
+Certain individual accommodations can, in particular circumstances, be resource-taxing, require time-consuming oversight on the part of the education institution, pit disability advocates against faculty, and place undue burdens on students with disabilities and their families to navigate their educational experience and environment.[166] UDL fosters student independence and autonomy, avoids stigmatizing individual students, and creates a more inclusive and welcoming education setting for everyone.
+
+UDL recognizes that people learn in a variety of ways. To optimize learning, education providers should provide flexible learning environments that emphasize the three principles of UDL and offer:
+
+Multiple means of representation to give learners various ways of acquiring information and knowledge.
+Multiple means of expression to provide learners alternatives for demonstrating what they know.
+Multiple means of engagement to tap into learners’ interests, challenge them appropriately, and motivate them to learn.
+From The National Center on Universal Design for Learning: www.udlcenter.org/aboutudl/whatisudl/3principles (date retrieved: October 20, 2017).
+
+Education providers should incorporate UDL principles when developing or modifying curriculum and learning plans, constructing new buildings, undertaking renovations, buying new computer systems, launching new websites, designing courses,[167] delivery methods and evaluation methodologies, and when they are setting up programs, services, policies and procedures.
+
+Example: A school board takes steps to make sure that curriculum materials are available in electronic text format at the same time print materials are provided to all students, so that students who need alternative formats (e.g. students with visual impairments or learning disabilities) do not experience delay.
+
+Education providers should never create new barriers when designing new systems or structures or revising old ones.[168] Education providers that knowingly create new barriers for people with disabilities, or take steps that perpetuate existing barriers, may violate the Code.[169]
+
+Along with the expectation to prevent barriers at the design stage through inclusive design, education providers need to be aware of systemic barriers in systems and structures that already exist. They should actively identify and seek to remove these existing barriers.
+
+Example: A school board reviews its website to identify possible barriers for people with disabilities. It unlocks several design elements so that people with low vision can increase the font size on their desktops and “pinch" out or zoom in closer on their mobile devices. It adds descriptive text tags to logos and images for users with very limited or no vision. It also modifies the presentation of the website’s content to ensure high colour contrast and clear “focus order.” This allows people with low vision and people who use assistive technologies to more easily access the information and navigate through content.
+
+It is important to note that even where the principles of UDL have been fully implemented and schools have adopted a comprehensive approach to removing barriers, some barriers may continue to exist for students with disabilities.
+
+Where the best known universal design standards have been applied, and barriers continue to exist because it is impossible to remove those barriers at a given point in time, then, as part of the duty to accommodate, next best alternatives or temporary solutions for individual students must be explored and implemented, if to do so would not result in undue hardship.
+
+Examples of UDL features:
+
+Course management system (CMS)
+
+implementation of a centralized electronic course management system
+allows timely communication with students
+can be accessed independently by students at any time.
+PowerPoint slides
+
+as a complement to lectures
+compatible with adaptive technology (e.g. screen reader software)
+available to students through CMS.
+Lectures
+
+recorded and made available through podcasts
+podcasts made available in multiple formats (audio, video + audio, plain text transcription)
+available to students through CMS
+collaborative note-taking process (student rotation); notes available through CMS
+could be made available on video with closed captioning.
+Textbooks and course materials
+
+available to all students in print and electronic formats, wherever possible.
+Communication
+
+course expectations (including bona fide academic requirements) communicated clearly to students in multiple ways (e.g. in course syllabi, verbally, electronically, with PowerPoint, etc.)
+changes and announcements to due dates, scheduling, etc. are included in the class podcast (then made available on the CMS), conveyed through group email, as well as communicated verbally in class.
+Assessment
+
+students provided with choice of assessment method (e.g. a 100% final exam, multiple quizzes, written papers, individual or group presentations, multi-media project, portfolios, service activity, etc.)
+test accommodations can include changes to test times, testing format, or the setting in which the test is taken
+all students given as much time as needed to complete exams (where restricted test-taking time is not a bona fide academic requirement).
+Information adapted from Rachel E. Smith and Tara Buchannan, “Community Collaboration, Use of Universal Design in the Classroom,” (2012) Journal of Postsecondary Education and Disability, 25(3), 259-265.
+
+------------------------------------
+8.3 Accommodation process
+8.3.1 Basic principles
+In addition to designing inclusively and removing barriers, education providers must respond to individual requests for accommodation. The principles of respect for dignity, individualization, and inclusion and full participation apply both to the substance of an accommodation and to the accommodation process. The way an education institution provides and implements an accommodation is subject to human rights standards. 
+
+At the heart of the accommodation process is the responsibility, shared by all parties, to engage in meaningful dialogue about accommodation, and to seek out expert assistance as needed. Everyone involved should co-operatively engage in the process, share information, and avail themselves of potential accommodation solutions.
+
+Back to Top
+
+8.3.2 Sharing information
+Information about accommodation procedures should be readily available to students, and where applicable, their parents/guardians.[170] Effective communication about accommodation procedures is an essential part of creating an education environment that encourages and supports accommodation requests.[171]
+
+All students (and their parents/guardians, where applicable) should be informed that students with disabilities are entitled to accommodation, the process for requesting an accommodation, their right to take part in such a process, and any other information that may be helpful in making the accommodation process more understandable and accessible. The accommodation process should be part of the regular life and discourse of the education institution.
+
+Education providers should make clear, consistent and regular declarations to staff, the student body, and parents/guardians, where appropriate, that the institution
+is committed to fulfilling its responsibilities under the Code, including its duty to accommodate students with disabilities. This message should be communicated early and often in application and registration materials, orientation packages, newsletters, on the institution’s website, in course syllabi, by instructors verbally, etc. Links to policy references and other resources should be provided, including links to the OHRC’s Policy on accessible education for students with disabilities, 2018,
+
+other relevant institution policies (such as its human rights, accommodation and privacy policies), links to information about the institution’s equity/human rights office, where appropriate, and training resources for faculty, staff and students.[172]
+
+When communicating about the accommodation process, education providers should always take care not to violate the privacy of, or divulge confidential information about, individual students.
+
+Back to Top
+
+8.3.3 Timeliness
+Accommodations must be provided in a timely manner. Delays in providing accommodation have the potential to directly impede a student’s ability to access and take part in the curriculum.[173] Delayed accommodations may also contribute to disability-related behavioural issues and the challenges faced by front-line educators in dealing with these issues.[174] Unreasonable delays may be found to violate the procedural duty to accommodate, and thus constitute a breach of the Code.[175]
+
+Examples of delays that students with disabilities may experience include: 
+
+waiting long periods of time for textbooks and other academic materials in alternative formats[176]
+delays in receiving professional assessments
+delays in receiving interim accommodations
+delays in the provision of support staff (e.g. educational assistants, special needs assistants, sign language interpreters, etc.)
+waiting lists for other types of special education services (e.g. identification hearings, classroom placements, preparation of accommodation plans, implementation of accommodation plans, processing of claims for funding etc.)
+delays in receiving needed adjustments to accommodations.
+When making accommodation requests, students have a responsibility to give education providers ample time to ensure that accommodations will be available when needed.
+
+Where the most appropriate accommodation cannot be provided right away, education providers have a duty to provide for interim accommodation as the next best and timely solution while planning for a more appropriate and permanent solution. In the meantime, this will enable students to be as productive and involved as possible.
+
+Example: A child in grade one has difficulty learning to read and shows signs of dyslexia. While on a waiting list for a professional assessment, the child’s parents, together with the school, explore and implement known effective reading techniques for early intervention as an interim accommodation, such as the Empower Reading program developed at Toronto’s Hospital for Sick Children. With inclusive design in mind, the school board also puts in place a new early screening program, as research indicates that early intervention is critical to developing reading skills, especially for children with learning disabilities.
+
+Example: A student approaches his university’s disability office, saying that he feels depressed, and is unable to eat or sleep, which is having a negative effect on his ability to concentrate in class. The disability office refers him to a medical professional to assess him for a disability and any accommodation needs. In the meantime, the disability office explores accommodation solutions with the student because there is a perception that the student may have a disability. These interim accommodations may change, depending on the assessment the student receives.
+
+ARCH Disability Law Centre reported to us that it “has received a number of calls from parents of students with disabilities who have been excluded from school until they get a psychological assessment and a behaviour management plan from a specialized facility. In most of these cases, the waiting lists for these assessments were over a year and as a result many of the students did not attend school for many months.”[177]
+
+In a 2016 report, Ontario’s Provincial Advocate for Children and Youth stated, “Families reported paying up to $3,000 out of their own pockets for independent psychological assessments because they couldn’t stand watching their children struggling while they waited for a diagnosis through the school. It’s unfair and inequitable because not all families can afford to do this or have access to professionals who can conduct these assessments, especially in northern, remote and fly-in Aboriginal communities.”[178]
+
+Accommodating a student with a disability in a timely way may be hindered by a lack of appropriate disability support services in the community to identify the student’s disability-related needs and limitations, or to assist with an accommodation. For example, waiting lists for professional assessments can be extremely long.
+
+In its 2017 Annual Report, People for Education wrote that “61% of elementary principals and 50% of secondary principals report insufficient access to psychologists to meet the needs of their students. Almost half of schools report that they have access to a psychologist only on an on-call basis.” The report goes on to state that, “[b]ased on available resources, some boards limit the number of students that principals can put forward for assessment each year.” [179]
+
+The lack of a formal assessment should not thwart a student’s access to accommodation for their disability-related needs. In these cases, education providers should use the best information available to facilitate the accommodation, and consider:
+
+how the student identifies their own needs
+a history of formally identified disability
+third-party reports
+personal observations by the disability service professionals
+screening tools
+a history of academic accommodations
+relevant documentation from previous educational institutions
+proof of disability from non-medical sources.
+Where the needs of a student are well-known and not in dispute, and accommodations can be put into place right away, education providers should consider whether they can waive the requirement for a professional assessment. Where a professional assessment is imperative, but not immediately available, education providers have a responsibility to explore, provide and evaluate interim accommodation while awaiting the assessment.
+
+Back to Top
+
+8.3.4 Accommodation after a deadline, test or course has been completed
+Education institutions need to consider all requests for accommodation meaningfully on an individualized basis. Policies and practices that state or imply that education institutions will not consider requests for accommodation after the completion of a deadline, test, course, etc. raise human rights concerns.
+
+Depending on the nature of a disability, a student may not be able to request accommodation in a timely way. For example, some types of mental health disabilities may leave a student unable to identify that they have a disability or that they have accommodation needs. A student may be experiencing a disruption in their functioning but may not be able to follow the institution’s process for arranging accommodation. A student may not have prior warning that they will have accommodation needs, or they may find themselves in a situation where they are experiencing disability-related symptoms for the first time. In these circumstances, if a student has failed to meet performance expectations in a class, course, program, etc., the institution has an obligation to consider accommodation after the fact.
+
+Education institutions should establish a process to meaningfully consider requests to extend a deadline, redo a test or course, etc. If a process already exists, education providers should provide clear information to students, instructors and staff about that process.
+
+Example: Three weeks into the second semester, a disability office receives an accommodation request from a student who wants to write a final exam that she missed from the previous term. The student makes the request as soon as she is able, saying that she missed the exam because of being hospitalized for a disability. She provides documentation to this effect. The school makes the arrangement for her to write the exam, and adjusts her final mark accordingly.
+
+Students should communicate their needs to the institution as soon as they are able, and be prepared to provide documentation to support their request for accommodation. While an education provider has a responsibility to consider all accommodation requests in a meaningful way, the duty to accommodate is not limitless.[180] There may be narrow circumstances where it may not be reasonable or possible to accommodate a student’s disability, such as, for example, where too much time has passed since the person took a course, attended the institution, etc.
+
+Back to Top
+
+8.3.5 Dispute resolution
+Education providers need to provide an effective and transparent process to resolve disputes that arise in the accommodation process. The right to a mechanism for redress for students with disabilities has been recognized at the international level.[181]
+
+The AODA Integrated Accessibility Regulation requires that service providers, including education institutions, establish a customer service feedback process for receiving and responding to feedback specifically about the way they provide accessible goods or services to people with disabilities. Obligated organizations must also make the information about their feedback processes available to the public. The processes must allow for feedback in a variety of ways including in person, by telephone, in writing or via email. The processes must also specify the actions that the organizations are required to take when complaints are received.[182]
+
+The lack of an effective and timely dispute resolution mechanism at the primary and secondary levels of the public education system in particular is a serious, longstanding issue that has caused considerable discord in the relationships between education providers, students and their families.[183] The lack of such a mechanism has resulted in significant stress for parents/guardians, students with disabilities and teachers, and has caused students to miss crucial time in school. Currently, many of these disputes end up as human rights claims at the HRTO, due to the lack of an appropriate alternative.
+
+In a recent survey, a majority of parents of students with intellectual disabilities in Ontario reported that “there had been conflict with the school over their children’s education and that the conflict resolution process available to them fell short in many ways. For instance, 69.1% of parents involved in a conflict reported that they were not given access to necessary information during the process and 63.7% of parents reported that their knowledge of their own child was not properly recognized by decision-makers.” A majority of parents involved in a conflict situation reported that “at one time or another, no appropriate conflict resolution process was available to them for accommodation issues (52.5%) or inclusion issues (58%).” The organizations conducting the survey wrote: “Parental narratives tell the story of poor information, misinformation or no information at all. A critical lack of productive, shared decision-making and collaboration seemed to be characteristic of the experiences of parents.”[184]
+
+In keeping with the requirements of the AODA regulations,[185] primary and secondary students and their parents/guardians should have timely access to a mechanism that will hear and resolve issues related to identifying a student’s disability-related needs, programs and services, and any other process issues that may arise.[186] The mechanism should comprise or have access to qualified individuals representing a range of interests. At the post-secondary level, students should also have an avenue to address and resolve accommodation disputes in a timely fashion.
+
+The purpose of a dispute resolution mechanism should be to identify problems and determine ways to solve them that would permit the student access to educational services with a minimum of delay. Educational institutions should facilitate this process and provide reasonable assistance to students, and where applicable, their parents/guardians. Dispute resolution procedures that are not timely or effective could amount to a failure of the duty to accommodate.
+
+Back to Top
+
+8.4 Appropriate accommodation
+8.4.1 Basic principles
+The duty to accommodate requires that the most appropriate accommodation be determined and provided, unless this causes undue hardship. The most appropriate accommodation is one that most:
+
+respects the student’s dignity
+responds to the student’s individualized needs
+best promotes inclusion and full participation.
+An accommodation will be considered appropriate if it will result in equal opportunity to attain the same level of performance, or to enjoy the same level of benefits and privileges enjoyed by others, or if it is proposed or adopted to achieve equal opportunity, and meets the student’s disability-related needs. The appropriateness of an accommodation is not determined by whether or not the student succeeds in school.[187]
+
+The aim of accommodation is the inclusion and full participation of students with disabilities in educational life.
+
+Example: In one case, the HRTO, applying the Supreme Court of Canada’s Moore decision, stated, “…if a special needs student is denied meaningful access to education, it is implicit that the accommodations provided were either inappropriate or inadequate.”[188]
+
+Ultimately, to be considered appropriate, accommodation must provide meaningful access to education.
+
+Example: The parents of a boy with an intellectual disability are told that the local school cannot meet his needs. The school proposes busing him to another school a considerable distance from the boy’s home. The only pick-up and drop-off times available to the boy are within the hours of a normal school day. As the bus ride can take up to an hour or more each way, this accommodation would likely not be considered appropriate as it significantly cuts into the student’s education time.[189]
+
+Education providers must make efforts to build or adapt education services to accommodate students with disabilities in a way that promotes their full participation. Barriers must be prevented or removed so that students with disabilities are provided with equal opportunities to access and benefit from their environment and face the same duties and requirements as everyone else, with dignity and without impediment.
+
+At the same time, accommodations that are entirely outside of the education service being offered, or the mandate of the education provider, would likely not be considered appropriate.
+
+Example: In one case, the HRTO stated, “While school boards are expected to modify their programs and services to meet the needs of their students and to accommodate the students’ needs to the point of undue hardship, there is no obligation on them to develop and provide a service that is wholly different from their legislated mandate.” The HRTO found that the Education Act, in describing the duties of teachers, does not call for teachers to go to the homes of students to motivate them to attend school. The HRTO found that the fact that this accommodation was not available to the student did not constitute a breach of the Code.[190]
+
+Back to Top
+
+8.4.2 Forms of accommodation
+Many different methods and techniques will respond to the unique needs of students with disabilities. Accommodations may include modifying or changing an education provider’s:
+
+buildings, facilities and services
+policies and processes
+procurement and third-party contracts
+performance standards, conditions and requirements, where they are not bona fide academic requirements[191]
+decision-making practices
+culture
+methods of communication.
+Depending on a student’s individual needs and the nature of the education service being provided, accommodations may include:[192]
+
+modifications to improve the physical accessibility of educational buildings, facilities, resources and student housing
+support services, such as assessment or advice on learning strategies
+a modified curriculum
+modifications to a student’s individual learning plan
+modification to evaluation methodologies, such as extended time when taking tests[193] and completing assignments, or alternative evaluation formats
+academic materials in alternative formats (e.g. Braille, large print, digitized text, voice activated software, assisted hearing devices)[194]
+sign language interpretation services
+real-time captioning
+behaviour management plans
+referrals to internal and external support services (e.g. school social worker, counselling agency)
+provision of and training on adaptive technology
+assistance from specialized professionals
+in-class supports (e.g. tutors, interpreters, note-takers, educational assistants, personal readers)
+transportation to and from school[195]
+making attendance requirements flexible, where possible, if non-attendance can be shown to be linked to a student’s disability
+modifying rules around non-compliance with deadlines, if non-compliance can be shown to be linked to a student’s disability[196]
+considering requests for accommodation after a deadline, test or course completion
+modifying “no pets” policies to allow guide dogs[197] and other service animals[198]
+considering a student’s disability as a mitigating factor when addressing behaviour that would otherwise warrant imposing sanctions[199]
+time off or leaves of absence (e.g. to attend treatment).
+Back to Top
+
+8.4.3 Placement
+At the primary and secondary levels, before considering placing a student in a self-contained or specialized classroom, education providers must first consider inclusion in the regular classroom.[200] In most cases, appropriate accommodation will be accommodation in the regular classroom with supports. However, every student with a disability is unique. To provide appropriate accommodation to all students with disabilities, education providers must, with the assistance of parental input, assess each student’s particular strengths and needs, and consider these against a full range of placements, programs and services. Ultimately, appropriate accommodation will be decided on an individual basis.
+
+In determining the most appropriate placement, education providers should consider factors such as:
+
+the student’s preferred learning style
+the student’s academic performance (grades and other signs of advancement or regression)
+the length of time the accommodation will take to arrange
+whether supports provided are compatible with accommodation supports used at home
+the geographical proximity of a placement to the student’s home (ideally, students should be able to attend their neighbourhood school)[201]
+the extent to which a placement affords the student with opportunities to socialize and interact with other students
+the degree to which a placement addresses health and safety issues, where applicable.
+In the Eaton decision, the Supreme Court of Canada established that equality may sometimes require different treatment that does not offend an individual’s dignity.[202] Emily Eaton, a student with a disability, was initially placed in an integrated classroom. However, after three years, her teachers and assistants concluded that this placement was not in her best interests and she was moved to a specialized classroom. Her parents disputed the change and appealed the decision up to the Supreme Court of Canada. The Court stated that the failure to place Emily Eaton in an integrated setting did not create a burden or disadvantage for her, because such a placement was not in her best interests.
+
+According to the Court,
+
+While integration should be recognized as the norm of general application because of the benefits it generally provides, a presumption in favour of integrated schooling would work to the disadvantage of pupils who require special education in order to achieve equality …. Integration can be either a benefit or a burden depending on whether the individual can profit from the advantages that integration provides.
+
+At the same time, the Supreme Court has also said that the search for accommodation is a multi-party inquiry.[203] In education, this means that students with disabilities, their parents/guardians, as well as educators, administrators and any necessary experts together must consider the best interests of the student in determining the most appropriate placement accommodation.
+
+Where placement outside the regular classroom is determined to be the most appropriate accommodation, the education provider should still make reasonable efforts to include the student in school programs and activities with students without disabilities, wherever possible. For example, the student should be afforded the opportunity to take part in regular music and art classes, lunch, recess, gym, school trips, etc.
+
+Education providers need to take steps to ensure that placement decisions are not influenced by negative attitudes toward, or stereotypes about particular students or communities.
+
+Back to Top
+
+8.4.4 Accommodation process as a continuum
+Accommodation is a process and is a matter of degree, rather than an all-or-nothing proposition, and can be seen as a continuum. At one end of this continuum is full accommodation that most respects the student's dignity and promotes confidentiality. Alternative accommodation (which would be less than “ideal”) might be next on the continuum when the most appropriate accommodation is not feasible. An alternative (or “next-best”) accommodation may be implemented in the interim while the most appropriate accommodation is being phased in or put in place at a later date when resources have been put aside.
+
+The highest point in the continuum of accommodation must be achieved, short of undue hardship.[204] At the same time, human rights case law makes it clear that the purpose of the Code is to accommodate a person’s needs, not their preferences[205] or expectations.[206]
+
+The Code does not guarantee “perfect” accommodation,[207] nor does it guarantee the right to any one particular form of accommodation.[208] If there is a choice between two accommodations that respond equally to a student’s needs in a dignified way, then the education provider is entitled to select the one that is less expensive or less disruptive.
+
+Example: While in grades 1-3, a student with a developmental disability received one-on-one services from a full-time Educational Assistant (EA) as an accommodation. Based on a professional assessment of the nature and extent of the student’s needs, a review of her academic and social progress that showed improved academic standing and increased independence, and input from the student’s parents, the school board proposed a trial accommodation in grade 4 that involved the student sharing the support of a full-time EA with another student.
+
+Before opting for the less expensive or disruptive option, however, an accommodation provider must first demonstrate, considering the student’s specific needs, that the accommodations are in fact equally responsive and equally dignified.
+
+Determining the “most appropriate” accommodation is a separate analysis from determining whether the accommodation would result in undue hardship. If a particular accommodation measure would cause undue hardship, the next-best accommodation must be sought.
+
+Back to Top
+
+8.4.5 Meeting education requirements
+Section 17 of the Code states that the right to be free from discrimination is not infringed if the person with a disability is incapable of performing or fulfilling the essential duties or requirements attending the exercise of the right. Once appropriate accommodation is received, students must still be able to perform the essential requirements of the education service. While courts and tribunals have provided little guidance on the nature of essential duties and requirements, terms that have been used include “indispensable,” “vital,” and “very important.”
+
+Depending on the level of education in question, essential requirements may be defined quite differently. At the primary and secondary levels, for instance, there is a statutory right to education for all children. Each child is entitled to the opportunity to develop their unique abilities and talents. Therefore, the essential requirements of the education service at these levels would be defined broadly, and would likely include the student’s overall physical and social development, in addition to their academic performance.
+
+At the post-secondary level of education, the education right would be defined more narrowly, and the essential requirements of the service at this level would likely be more focused on academic performance. An appropriate accommodation at the post-secondary level would enable a student to successfully meet the essential requirements of the program, with no alteration in bona fide standards or outcomes, although the way the student demonstrates mastery, knowledge and skills may be altered. In this way, education providers are able to provide all students with equal opportunities to enjoy the same level of benefits and privileges and meet the requirements for acquiring an education without the risk of compromising academic integrity.[209]
+
+Example: A college policy requires students to fulfil a minimum number of in-class hours to receive credit for a course. However, in response to the needs of students whose disabilities make it difficult or impossible to attend school full-time, the policy states that the attendance requirements may be modified where appropriate.
+
+Students and their advocates have told the OHRC that, at times, colleges and universities may be too quick to jump to the conclusion that a course requirement or standard is essential, without first exploring alternatives. An academic requirement should not lightly be considered to be essential, but should be carefully scrutinized. For example, at the post-secondary level, it may likely be an essential requirement that a student master core aspects of a course curriculum. It is much less likely that it will be an essential requirement to demonstrate that mastery in a particular format, unless mastery of that format (e.g., oral communication) is also a vital requirement of the program.
+
+Example: A university professor in a nursing program requires all students to demonstrate proficiency in her course by passing an in-class essay test worth 100% of the student’s final grade. The primary aim of the course is to teach students clinical evaluation methodology. A student identifies that she has a disability that makes it difficult to process large amounts of written material under strict time constraints. The university’s disability services office arranges for the student to complete an independent study over the course of the semester that allows her to show mastery of the material and proficiency in the course. In this way, the university is able to provide the student with an accommodation that allows her to enjoy the same level of benefits as other students and meet the requirements for acquiring an education, without the risk of compromising legitimate academic requirements.
+
+The onus is on the education provider to show that a student is incapable of performing the essential requirements of the education service, even with accommodation.[210] Conclusions about inability to perform essential requirements must not be reached without actually testing the ability of the student. It is not enough for an education provider to assume that a student cannot perform an essential requirement. Rather, there must be an objective determination of that fact.[211] To this end, an individualized assessment will be necessary.[212]
+
+Example: A doctor enrolled in a residency program required accommodation of his ADHD and other disabilities to complete his rotations within various teaching hospitals and community practices. A human rights tribunal found that the university offering the program discriminated against him when it decided, based on an “impressionistic conclusion,” that providing the accommodation would fundamentally alter the program or lower its professional standards. There must be a substantive factual foundation to support a conclusion that a person cannot meet an essential requirement of a program.[213]
+
+Non-essential requirements are requirements that would not detract from the main purpose of the educational service if they were waived. Accommodation for non-essential requirements may include finding another way for the student to meet the requirement, doing it differently, or dropping it altogether.
+
+The duty to accommodate does not require an education provider to exempt a student from meeting bona fide academic requirements.
+
+Back to Top
+
+The legal test
+
+Section 11 of the Code prohibits discrimination that results from requirements, qualifications or factors that may appear neutral but that have an adverse effect on students with disabilities. Section 11 allows an education provider to show that a requirement, qualification or factor that results in discrimination is nevertheless reasonable and bona fide (legitimate). However, to do this, the education provider must show that the needs of the student cannot be accommodated without undue hardship.[214] In other words, an education provider must provide accommodation, up to the point of undue hardship, to enable a student to meet an essential requirement.
+
+The Supreme Court of Canada has set out a framework for examining whether the duty to accommodate has been met.[215] If prima facie discrimination (or discrimination on its face) is found to exist, an education provider must establish on a balance of probabilities that the standard, factor, requirement or rule:
+
+was adopted for a purpose or goal that is rationally connected to the function being performed (such as taking part in the education service)
+was adopted in good faith, in the belief that it is necessary to fulfil the purpose or goal, and
+is reasonably necessary to accomplish its purpose or goal, in the sense that it is impossible to accommodate the student without undue hardship.[216]
+As a result of this test, an academic rule or standard itself must be inclusive of as many students as possible and must accommodate individual differences up to the point of undue hardship. This makes sure that each student is assessed according to their own personal abilities.[217] The ultimate issue is whether the education provider has shown that they have provided accommodation up to the point of undue hardship.
+
+The following non-exhaustive factors should be considered during the analysis:[218]
+
+whether the education provider investigated alternative approaches that do not have a discriminatory effect[219]
+reasons why viable alternatives were not put in place
+ability to have differing standards that reflect group or individual differences and capabilities
+whether the education provider can meet their legitimate objectives in a less discriminatory way
+whether the standard is properly designed to make sure the desired qualification is met without placing undue burden on the students it applies to
+whether other parties who are obliged to assist in the search for accommodation have fulfilled their roles.
+An education provider cannot deny accommodations or otherwise avoid their obligations under the Code by citing fears about the dilution of academic integrity without first showing that they can meet the legal test set out above.
+
+Bona fide academic requirements
+
+Ultimately, the onus is on an education provider to show that an academic requirement is bona fide. To do this, the education provider would have to show that the needs of the student could not be accommodated without causing undue hardship.
+
+Once receiving appropriate accommodation, a student must be able to meet bona fide academic requirements, such as meeting academic standards for admission,[220] demonstrating specific skills, mastering the curriculum, and passing the class, course or program. In one case, the HRTO stated:
+
+The purpose of accommodation is to allow students with disabilities to demonstrate their ability to master the content and skills required to successfully pass the course without disadvantage because of their disability… Accommodation does not alter the academic standards by which success in a course is determined.[221]
+
+Education providers, particularly at the post-secondary level, should clearly set out what the bona fide academic requirements of a course or program are, to enhance transparency, consistency, fairness, and so that students know what is expected of them.
+
+Back to Top
+
+8.5 Accommodation planning
+As part of the duty to accommodate, education providers are responsible for taking steps to plan for accommodating students with disabilities. Effective planning will take place both on an organizational level, and on an individual level in relation to each student with accommodation needs. Individual planning should also address the transition needs of a student as they move from one level or type of education to another.[222] Effective accommodation planning should include collecting and analyzing aggregate data on students with disabilities, to make sure that education policies and practices do not have an adverse effect on these students.[223]
+
+Accommodation is an ongoing process and accessibility, accommodation and learning plans should be reviewed on a regular basis. As with any other plan, documenting progress in writing helps with monitoring, accountability and future planning. Where academic requirements or facilities change over time, education providers need to review, modify or upgrade accommodations. Plans should be revised as the individual’s needs evolve, or the educational institution changes.
+
+Example: A change in the computer network could interrupt a student’s efficient use of a technical aid connected to the system. New equipment in the school or educational institution may require additional accommodation or modifications to existing accommodations.
+
+Back to Top
+
+8.5.1 Institutional accessibility policies and plans
+Education providers must develop accessibility policies and plans and take steps to ensure that accessibility plans comply with the requirements of human rights law and policy.[224] To be effective, an accessibility plan should set out an education institution’s specific commitments to providing equal access to education services for all students. Accessibility plans should:
+
+make a clear statement that the institution is committed to fulfilling its responsibilities under the Ontario Human Rights Code, including its duty to accommodate students with disabilities
+set goals, identify steps being taken and report on achievements the education institution has made in adhering to the principles of inclusive design, barrier removal, most appropriate or next-best or interim accommodation of remaining needs, individualization, confidentiality, and shared responsibilities in the accommodation process
+report on policies, procedures and mechanisms for implementation, monitoring, education and training, input, dispute resolution and accountability
+include timelines, performance measures and accountability structures; and respect the dignity and the right to inclusion and participation of students with disabilities in the process of planning for and implementing accessibility.
+How to achieve accessibility
+
+develop an accessibility policy and student complaint procedure
+review and identify accessibility barriers across educational facilities
+develop a standardized accessibility plan for future locations based not only on the AODA and the Ontario Building Code, but also on the Ontario Human Rights Code, and current standards and best practices in barrier-free design
+for existing facilities, develop a plan, and begin removing barriers
+collect and analyze aggregate data on students with disabilities and accommodation
+monitor progress toward achieving accessibility
+make adjustments, as necessary.
+Back to Top
+
+8.5.2 Individual accommodation plans
+Education providers should also develop an accommodation plan for each student with a disability who requires accommodation, in consultation with the student and/or their parents or guardians. At the primary and secondary levels, accommodation plans will likely be more prescriptive and structured and include learning objectives. At the post-secondary level, students might prefer to have more control over their accommodation planning, and plans would likely focus on specific accommodation services or modifications to evaluation methods, and would not be as tied to learning outcomes. Depending on the student’s individual needs and preferences, an effective accommodation plan may include:
+
+a statement of the student’s functional limitations and disability-related needs as they relate to accessing the service of education, including any necessary assessments and information from experts or specialists
+arranging for necessary assessments by a health or other professional
+identifying the most appropriate accommodation(s)
+identifying interim accommodations or early interventions
+a statement of the specific services and supports required by the student (e.g. assistive technology devices)
+ordering any necessary products or services
+the student’s present levels of educational performance and a statement of current educational status (may not be required at the post-secondary level)
+a statement of annual goals (including specific performance indicators and short-term objectives)
+incorporating input from the student and/or parents/guardians
+identifying and developing, or making changes to, a student’s learning plan, strategies and tools
+clear timelines for the various stages of the accommodation process
+specific steps to be taken to meet annual goals
+criteria, procedure and schedule to determine if he accommodation is facilitating the student’s educational goals
+a mechanism for review and re-assessment, where necessary, to determine whether the student’s accommodation needs are being met
+an accountability mechanism (for example, if the plan is not implemented, or is not implemented effectively, or in a timely fashion).[225]
+A student with a disability is entitled to accommodation of their disability-related needs, regardless of whether the education provider has completed an individualized accommodation plan. Many students with disabilities do not have formal accommodation plans (IEPs, for example), but if they can verify through medical or healthcare documentation that they have a disability, they are entitled to accommodation under the Code.[226]
+
+Back to Top
+
+8.5.3 Transitioning to higher or different forms of education
+At the primary and secondary levels, accommodation plans should also include information outlining the student’s transition needs.[227] For example, this might include a plan to have the student take specific courses designed to prepare him or her for post-secondary study, or it might outline a strategy to have the student take part in a vocational educational program or other type of “co-op” placement. The focus should be on how the student’s education program can be planned to facilitate a successful transition to their goals after secondary school.[228] Each student is unique, and goals may include post-secondary schooling, vocational training, integrated employment, continuing and adult education, independent living, or community participation.
+
+School staff should inform students that, where the student so desires, staff will communicate with the student’s prospective educational institution or employer about accommodation practices or effective learning strategies to help facilitate the student’s transition.
+
+Transition planning will also be appropriate in situations where students are transferring from one type of educational setting to another.[229]
+
+Example: An 11-year-old girl with a history of behavioural difficulties has made significant progress in a section 23 program.[230] She has learned effective anger management techniques and is ready to be re-integrated into the regular school system with supports. Working together, her former and prospective teachers, her parents and medical professionals develop a plan to facilitate this transition.
+
+Back to Top
+
+8.6 Duties and responsibilities in the accommodation process
+The accommodation process is a shared responsibility. Everyone involved should co-operatively engage in the process, share information and consider potential accommodation solutions. It is in everyone’s best interests that congenial and respectful relationships be maintained throughout the accommodation process.[231]
+
+A student with a disability, or their parent/guardian, has a responsibility to:
+
+make accommodation needs known to the best of their ability, preferably in writing, so that the education provider can make the requested accommodation[232]
+answer questions or provide information about relevant restrictions or limitations, including information from medical and health care professionals[233]
+take part in discussions about possible accommodation solutions[234]
+co-operate with any experts whose assistance is required to manage the accommodation process or when information is needed that is unavailable to the student with a disability
+meet bona fide academic requirements, once accommodation is provided
+work with the education provider on an ongoing basis to manage the accommodation process[235]
+advise the education provider of difficulties they may be experiencing in accessing educational services, including problems with arranged accommodations.
+The education provider has a responsibility to:
+
+advise students, and their parents/guardians, of available accommodations and support services, and the process for accessing these resources
+be alert to the possibility that a person may need an accommodation even if they have not made a specific or formal request[236]
+accept a student’s request for accommodation in good faith (even when the request does not use any specific formal language), unless there are legitimate reasons for acting otherwise
+get expert opinion or advice where needed (but not as a routine matter)
+take an active role in ensuring that alternative approaches and possible accommodation solutions are investigated,[237] and canvass various forms of possible accommodation and alternative solutions[238]
+consult with the student to determine the most appropriate accommodation
+communicate regularly and effectively with the student (or their parents/guardians, where appropriate), providing updates on the status of the accommodation and planned next steps[239]
+take steps to include students with disabilities in in-class and extra-curricular activities
+keep a record of the accommodation request and action taken
+maximize a student’s right to privacy and confidentiality, including only sharing information about the student’s disability with those directly involved in the accommodation process
+limit requests for information to those reasonably related to the nature of the need or limitation, and only to facilitate access to education services
+implement accommodations in a timely way,[240] to the point of undue hardship
+bear the cost of any required medical information or documentation (for example, the education provider should pay for doctors’ notes, assessments, letters setting out accommodation needs, etc.)[241]
+bear the cost of required accommodation[242]
+make sure that the school environment is welcoming and that all students treat one another with respect
+take immediate remedial action in situations where bullying and harassment are or may be taking place
+educate all faculty (e.g. teachers, instructors, professors, etc.), staff and students about disability-related issues.
+On an institutional level, the education provider has a responsibility to:
+
+review the accessibility of the educational institution as a whole, including all education services[243]
+design and develop new or revised facilities, services, policies, processes, courses, programs or curricula inclusively, with the needs of students with disabilities in mind
+make sure that the costs of accommodation are spread as widely as possible throughout the institution.[244]
+Unions, professional associations, and third party educational service providers are required to:
+
+take an active role as partners in the accommodation process
+facilitate accommodation efforts
+support accommodation measures regardless of collective agreements,[245] unless to do so would create undue hardship.
+Although the student seeking accommodation has a duty to assist in identifying appropriate accommodation that will meet their needs, they are not responsible for originating a solution[246] or leading the accommodation process. They are also not required to discuss their disability-related needs with anyone other than the people directly involved in the accommodation process.[247] It is ultimately the education provider’s responsibility to implement solutions, with the co-operation of the student seeking accommodation (or their parent/guardian, where appropriate).
+
+If the accommodation is required to allow the student to be able to take part in the education services without impediment due to disability, the education provider must arrange and cover the cost of the accommodation needed,[248] unless this would cause undue hardship.
+
+Where a student requires assistance for their disability beyond what is required to access education services equally, such as an assistive device for daily living, the education provider would not generally be required to arrange or pay for it, but is expected to allow the student to access this type of accommodation without impediment.
+
+Back to Top
+
+8.6.1 Duty to inquire about accommodation needs
+In general, the duty to accommodate a disability exists for needs that are known or ought to be known. Education providers are not, as a rule, expected to accommodate disabilities they are unaware of. However, in some circumstances, the nature of certain disabilities may leave students unable to identify that they have a disability, or that they have accommodation needs.[249]
+
+Example: A third-year university student begins to exhibit erratic behaviour. Although she has been a successful student to date, she begins missing classes and fails to submit her coursework on time. In the middle of a lecture, she suddenly starts shouting inexplicably. The university professor arranges to meet with the student after class to inquire into her situation. As a result of this discussion, the professor contacts the university’s Office for Students with Disabilities (OSD/DSO). A meeting is arranged and the student is offered assistance. The university helps arrange counselling and support services for the student who, ultimately, is diagnosed with schizophrenia. The Office for Students with Disabilities then works with the student and her professors to arrange academic accommodations.
+
+Education providers should also be aware that students who know that they have a disability may be reluctant to disclose it, due to the considerable stigma surrounding some disabilities, particularly mental health issues and addictions.[250]
+
+In some cases, an education provider may be required to pay special attention to situations that could be linked to a mental health disability. Mental health disabilities and addictions should be addressed and accommodated in the education context like any other disability.
+
+Education providers must attempt to help a student who is clearly unwell or perceived to have a disability by inquiring further to see if the student has needs related to a disability, and offering assistance and accommodation.[251] Even if an education provider has not been formally advised of a disability, the perception of such a disability will engage the protection of the Code.
+
+Where an education provider is aware, or reasonably ought to be aware, that there may be a relationship between a disability and a student’s behaviour or academic performance, the education provider has a “duty to inquire” into that possible relationship before making a decision that would affect the student adversely.[252] This includes providing a meaningful opportunity to the student (and/or their parent/guardian, where appropriate) to identify a disability and request accommodation. A severe change in a student’s behaviour or academic performance could signal that the situation warrants further examination.
+
+ARCH Disability Law Centre reported that it has “been contacted by clients about the duty to inquire in a number of circumstances. For instance, in one case a student who had been diagnosed with schizophrenia was having a number of interpersonal issues with his peers due to his alleged “odd behaviour.” The university held a meeting with the student about his behaviours and subsequently unenrolled him from the program without inquiring about the presence of a disability.”[253]
+
+Where a student exhibits inappropriate behaviour due to a disability, education providers have a duty to assess the student individually before imposing measures that may affect the student negatively. Such measures might include withdrawing services (for example, excluding the student from school) or imposing discipline. Before sanctioning a student for misconduct or “unacceptable behaviour,” an education provider must first consider whether the actions of the student are caused by a disability, especially where the education provider is aware or perceives that the person has a disability.[254] The student’s disability must be considered in determining what, if any, sanctions are appropriate, unless this causes undue hardship.
+
+Example: A boy in grade 2 regularly interrupts his classmates and disrupts the teacher’s lessons. When repeated reminders do not improve the problem, the teacher considers her options. Before escalating the situation, she contacts his parents to make further inquiries. Together, they arrange for an educational assessment which reveals that the boy has autism spectrum disorder. They are then able to take steps to put the appropriate supports in place to help him succeed at school.
+
+Frequent and visible declarations[255] of the institution’s commitment to uphold its responsibilities under the Ontario Human Rights Code can go a long way toward making students and their families feel comfortable asking for accommodations. Education providers should always inform students, and their parent(s)/guardian(s) where appropriate, that a disability-related assessment (such as a medical assessment) or accommodation can be provided as an option to address academic performance issues, and any other issues related to the student’s participation in education. Education providers should have an up-to-date list of community and support services that specialize in assisting people with disabilities and their families. These resources should be circulated widely and posted publicly so that students with disabilities and their families know of their existence.
+
+Inquiries about possible disability-related needs must be balanced with respect for a student’s dignity and their right to confidentiality.[256] A respectful way to inquire would be to ask whether there is anything a student needs in the way of support to help them participate effectively at school. Education providers should document the steps they take to fulfil the duty to inquire. Students should not be pressured to share more information than they are comfortable sharing.
+
+Where a student (or their parent/guardian) denies the existence of a disability, or refuses to participate or cooperate in the accommodation process by providing relevant information about their needs, an education provider’s duty to inquire (and broader duty to accommodate) may come to an end.[257] Education providers should not continue to inquire about a student’s possible needs where the student has reacted negatively.[258] Overly-intrusive, unwanted or repeated inquiries where a student has indicated that such questions are unwelcome may constitute harassment.[259]
+
+Where the student’s behaviour is not related to a disability, sanctions or discipline will generally apply, as usual.[260]
+
+Once disability-related needs are known, the legal onus shifts to the education provider.[261] Support or referral through the special education system, for example, or the Offices for Students with Disabilities at the post-secondary level, can help students get the support they need and to which they are legally entitled.
+
+Back to Top
+
+8.7 Medical information to be provided
+The provision of medical information by students with disabilities – the type, the scope and to whom – has privacy implications for students.[262] At the same time, education providers must have enough information to allow them to meet their duty to accommodate.
+
+When requesting accommodation from an education provider, students (and/or their parent/guardian) have a responsibility to provide sufficient information about their disability-related needs to facilitate the accommodation. Education services at the lower levels of education are broad and may include cultivating aspects of the student’s development beyond those which are strictly academic. Since the accommodations that younger students may require will often relate to their overall well-being, it may be appropriate for education providers at the primary and sometimes at the secondary levels to require more extensive and detailed information about a student’s disability-related needs. At the higher levels of schooling, where educational services are defined more narrowly and the focus is more on academic standards and accreditation, accommodations will generally be related to the student’s academic needs and the degree and type of information required by education providers will not likely be as broad.
+
+In an ideal world, all students, including students with disabilities, would be comfortable discussing all aspects of their personal identities in an open manner without fear of discrimination and/or harassment. However, in reality, some students may be reluctant to disclose their disabilities at school, particularly at the secondary and post-secondary levels, for fear of being stigmatized, denied opportunities, having the information “follow” them, or arousing unwanted curiosity and unnecessary concern from others.[263] Some students will have had bad experiences in the past that may have included being on the receiving end of intolerant attitudes and other forms of discriminatory treatment.
+
+An education provider is required to take requests for accommodation in good faith.[264] A student with a disability does not have to meet an onerous standard for initially communicating that a disability exists to trigger the education provider’s duty to accommodate. Education providers should limit requests for information to those reasonably related to the nature of the limitation or restriction, to assess needs and make the accommodation.
+
+The type of information that students may generally be expected to provide to support an accommodation includes:
+
+that the student has a disability[265]
+the limitations or needs associated with the disability
+whether the student can perform the essential academic requirements, with or without accommodation
+the type of accommodation that may be needed to allow the student to fulfill the essential academic requirements.
+Example: A student calls the disability services office (DSO) at his university to say he has been hospitalized suddenly due to a disability, and cannot submit an essay assignment by the deadline. Knowing that the person is in hospital, the university does not require confirmation that the student has a disability, but asks for information to indicate that his need is temporary in nature, and that he will be able to complete his assignment once he is released. The student provides this information, and the DSO works with the student’s professor to make an allowance for the missed deadline.
+
+Where there is a reasonable basis to question the legitimacy of a student’s request for accommodation or the adequacy of the information provided, the education provider may request confirmation or additional information from a qualified health care professional to get the needed information.[266]
+
+Where more information about a student’s disability is needed, the information requested must be the least intrusive of the student’s privacy while still giving the education provider enough information to make the accommodation. Students should not be asked to give blanket consent for the release of medical information or to authorize ongoing discussions between the education provider and the student’s medical or healthcare professionals. If further information is justifiably needed to make an accommodation, the student can be asked to provide express and voluntary informed consent to release that information.
+
+In the rare case where an education provider can show that it legitimately needs more information about the student’s disability to make the accommodation (as opposed to just the needs related to the disability), it could ask for the nature of the student’s illness, condition or disability[267] (for example, is it a mental health disability, a physical disability, a learning disability?), as opposed to a medical diagnosis.
+
+Education providers are not expected to diagnose illness or “second-guess” the health status of a student with a disability. An education provider is not entitled to substitute its own opinion for that of documentation provided by a doctor or other healthcare specialist.[268] Similarly, an education provider must not ask for more confidential medical information than necessary because it doubts the student’s disclosure of their disability based on its own impressionistic view of what a specific disability should “look like.”[269]
+
+Generally, the education provider does not have the right to know a student’s confidential medical information, such as the cause of the disability, diagnosis, symptoms or treatment,[270] unless these clearly relate to the accommodation being sought, or the student’s needs are complex, challenging or unclear and more information is needed.[271]
+
+In rare situations where a student’s accommodation needs are complex, challenging or unclear, the student may be asked to co-operate by providing more information, up to and including a diagnosis.[272] In such situations, the education provider must be able to clearly justify why the information is needed.
+
+However, wherever possible, an education provider must make genuine efforts to provide needed accommodations without requiring a student to disclose a diagnosis, or otherwise provide medical information that is not absolutely necessary.
+
+Example: A woman living with HIV provides medical verification that she has a disability to her university’s office for students with disabilities. The office helps her set up a schedule that avoids early morning classes, due to the insomnia and fatigue she experiences as a side effect of her medication. Neither the office nor the woman’s professors need to know the exact nature of her disability to make this accommodation.
+
+To implement appropriate accommodations that respect the dignity and privacy interests of people with disabilities, the focus should always be on the functional limitations associated with the disability, rather than a person’s diagnosis.
+
+Accommodation requires individualized assessment. The definition of disability under the Code is flexible and encompasses new and emerging disabilities and disabilities for which a precise diagnosis is unclear or has not yet been determined. Accordingly, the duty to accommodate can be triggered even when there is no specific diagnosis. Furthermore, a diagnosis does not necessarily help determine what accommodations need to be provided and may foster reliance on assumptions and stereotypes about particular disabilities.[273]
+
+Education providers should also keep in mind that diagnoses may change over time and may result in vastly different symptoms and experiences for different people. Therefore, a general statement that a person has a disability and that outlines their functional limitations will generally be far more helpful to the accommodation process than a diagnosis.
+
+There will be some cases where there may be overlap between a description of the student’s needs and an actual diagnosis. In these circumstances, it may be necessary for an education provider to require a diagnosis to appropriately accommodate a student.
+
+Example: In the course of providing information to her school principal to facilitate the provision of accommodation, a grade 11 student provides an assessment of her learning needs from an outside expert. The assessment outlines the learning supports she requires, and in doing so, identifies the student as having a learning disability.[274]
+
+The staff in offices for students with disabilities (OSDs/DSOs) at colleges and universities typically have expertise in dealing with accommodation issues in the academic environment, and can play a vital role in assisting with the accommodation process. Students may choose to provide these offices with more detailed information about their disabilities, including, for example, a diagnostic assessment, where they believe that to do so would facilitate the provision of accommodation. Educational institutions should make it clear to students that a diagnostic disclosure is purely voluntary, and is not required for a student to be eligible for any of the services and supports provided by the education provider, including those offered by a DSO.[275] The institution should not imply that accommodations will be quicker or better if a diagnosis is provided.
+
+Government, and other entities, should not require students to disclose a diagnosis to establish eligibility for student funding programs.[276]
+
+In situations where a diagnosis is necessary, the education institution is responsible for implementing procedures to make sure that student confidentiality is maximized.[277]
+
+Where a student’s needs are unclear, they may be asked for additional medical information or an independent medical assessment. However, there must be an objective basis for concluding that the initial medical information provided is inaccurate or inadequate. A request for more medical information should not be used to “second-guess” a student’s request for accommodation.[278] Requests must be warranted, take into account a student’s particular disability-related needs, and respect individual privacy to the greatest extent possible.[279]
+
+Example: A female student in the Department of Chemical Engineering and Applied Chemistry at a university is required to complete a research project in a laboratory, an environment that is considered “safety sensitive.” Her instructor notices that she often has trouble focusing on her work, often makes mistakes, and has had to excuse herself from the lab several times saying that she is feeling dizzy. When the instructor inquires further, the student says that she recently began taking medication for hypertension, but insists that she is fine, and that her doctor has cleared her to continue her studies. If the symptoms continue, the education institution may be justified in asking the student to attend an independent medical examination.[280]
+
+No one can be made to attend an independent medical examination or assessment, but failure to respond to reasonable requests may delay the accommodation until such information is provided, and may ultimately frustrate the accommodation process.
+
+Mere assertions of symptoms, such as statements that a student experiences “stress,” “anxiety,” “pain,” or “feels unwell” – things that many people commonly experience – may not be enough to establish a disability within the meaning and protection of human rights legislation. If choosing to disclose such information in writing, individuals and doctors should make it clear that these symptoms relate to a disability.[281]
+
+Example: At exam time, a college notices a sharp increase in the number of students asking for disability-related accommodations, citing stress and anxiety. The college is entitled to ask for more information to ascertain whether the symptoms described are linked to a disability.
+
+However, where these types of assertions exist alongside other indicators that the student is experiencing health problems, and where an education provider perceives that a student may have a disability, the Code’s protection will be triggered.
+
+Where a student provides disability-related information that an education provider deems “insufficient” to enable it to provide accommodation, the education provider cannot use its own failure to ask for additional information to deny the accommodation or to otherwise subject the student to negative treatment.[282]
+
+If the student does not agree to provide additional medical information, and the education provider can show that this information is needed, the student could be found to not have taken part in the accommodation process and the education provider would likely be relieved of further responsibility.[283]
+
+In some cases, two medical experts may provide conflicting information. For example, a student’s own doctor or specialist may outline different accommodation needs than an independent medical examiner’s report. Deciding which report to follow will depend on the facts of the situation and certain factors, such as which expert has more relevant experience and expertise, the degree of interaction with the student, and the methods used for the assessment, among others.[284]
+
+-------------------------------------
+In evaluating the seriousness or significance of risk, consider the following factors:
+
+The nature of the risk: What could happen that would be harmful?
+The severity of the risk: How serious would the harm be if it occurred?
+The probability of the risk: How likely is it that the potential harm will actually occur? Is it a real risk, or merely hypothetical or speculative? Could it happen often?
+The scope of the risk: Who will be affected by the event if it occurs?
+If the potential harm is minor and not very likely to occur, the risk should not be considered serious. If there is a risk to public safety, consideration will be given to the increased numbers of people potentially affected and the likelihood that the harmful event may occur.
+
+Where a student with a disability engages in behaviour that affects the well-being of others, an education provider may be able to argue that to accommodate the student would cause undue hardship based on health and safety concerns, specifically, that the accommodation would pose a risk to public safety. However, the seriousness of the risk will be evaluated only after accommodation has been provided and only after appropriate precautions have been taken to mitigate the risk.
+
+Where policies or procedures implemented in the name of minimizing risk intrude on the dignity and equality of students with disabilities, the education provider will need to show that the policy, procedure, etc. is a bona fide and reasonable requirement.[309]
+
+Education providers must consider a range of strategies to address the behaviour. Strategies will include assessing, and where necessary, reassessing and modifying any accommodations that are already in place for the student, and/or providing or arranging for additional supports. Appropriate and timely accommodation can often significantly alleviate risk and make the environment safer for everyone.
+
+Example: A boy in grade 5 with ADHD has been sent to the principal’s office repeatedly for acting out, initiating rough physical contact with other students, and on one occasion throwing a stapler against a wall. The principal sets up a meeting with the boy, his parents and his teacher. Together, they review the boy’s accommodation plan to make sure that he is receiving appropriate accommodation. They arrange to increase the level of EA (Educational Assistant) support in the classroom; they develop a behavioural management plan with a clear implementation strategy; and they agree on a schedule for ongoing communication. Over the remainder of the term, there is a marked improvement in the boy’s behaviour.
+
+The onus is on the education provider to establish that it cannot accommodate a student due to dangers related to health and safety.[310] Assessment of whether an accommodation would cause undue hardship based on health and safety must reflect an accurate understanding of risk based on objective and direct evidence rather than stereotypical views. Undue hardship cannot be established by relying on suspicions, impressionistic or anecdotal evidence, or after-the-fact justifications.[311] Anticipated hardships caused by proposed accommodations should not be sustained if based only on speculative or unsubstantiated concern that certain adverse consequences “might” or “could” result if the person is accommodated.[312]
+
+Where an education provider excludes a student from school for disability-related behaviour because of alleged health and safety risks without objective and direct evidence, and without being able to meet the undue hardship test set out in the Code, this will raise human rights concerns.
+-------------------
+Staff education and training are critical supports that an education institution can provide in the accommodation process. Disability awareness education and training should be available on an ongoing basis throughout the school year,[338] and should be mandatory parts of professional training for teachers, post-secondary faculty, and all staff in schools, school boards, colleges and universities. The student being accommodated, and the education staff involved in the accommodation process, should learn about disability issues and accommodation.
+
+Education and training on disability issues and human rights are essential to developing a “human rights culture” within an institution that supports the values and principles of the Code. Without an understanding of human rights issues relating to students with disabilities, and support for human rights principles, human rights policies and procedures will be less likely to succeed.[339]
+
+Example: A school board implements training to enable teachers to deal effectively with disability issues in the classroom. The training is designed to educate teachers, and to help teachers educate students, about issues of diversity and difference.
+
+Education and training are often seen as a panacea to all human rights problems. However, in isolation from other initiatives, education and training are unlikely to succeed in fostering a non-discriminatory environment. Similarly, inadequate education and training are not likely to be effective in bringing about a change in attitudes or behaviour.
+
+To bring about real organizational change, the education institution will also need to engage in regular, independent monitoring and evaluation to assess whether education and training initiatives are effective, appropriate, timely, and are meeting the objectives described above. Monitoring could include consultation with local disability communities, as well as a survey of the attitudes of staff receiving the training, to assess whether the training has been effective in increasing understanding or changing attitudes about ableism, barriers confronting students with disabilities, the importance of accommodation, and student experiences of discrimination and harassment.[340]
+
+The following items could be integrated into a human rights training program on disability issues:
+
+the types of barriers that students with disabilities face in education (e.g. ableism, structural impediments, stereotypes)
+the institution’s human rights strategy and human rights policies and procedures, such as complaint procedures and anti-discrimination and anti-harassment policies, and how these relate to students with disabilities
+how the institution accommodates people with disabilities
+how the institution or its staff, and other students can be part of a broader cultural shift to be more inclusive of students with disabilities
+the specific obligations that an education provider has to uphold people’s Code rights and ways it can do this
+the rights of students with disabilities under the Code
+the human rights system in Ontario, including how to file a human rights claim.
+Human rights education should not be a one-time event. Ongoing training should be provided to address developing issues, and regular refreshers provided to all staff. Training should be repeated if changes in the education institution or in the student’s accommodation plan make it necessary to modify the accommodation.
+
+Example: At the post-secondary level, computer systems staff may need to learn about the interaction of a new access device with the organization’s computer system.
+
+The best defence against human rights claims is for educational institutions to be fully informed about their responsibilities under the Code, and to take proactive steps to prevent and remove potential barriers for students with disabilities. By complying with their responsibilities under the Code, education institutions will reduce the chances of human rights claims being filed against them, and save the time and expense needed to defend against them.
+
+As the Supreme Court of Canada has stated, “Adequate special education… is not a dispensable luxury.”[341] Students with disabilities deserve to feel that they are valued and that they belong. Ontario’s success and prosperity as a province depends upon its ability to ensure that all students are given the opportunity to reach their full potential and contribute meaningfully to their communities. Ontario’s educational institutions play a crucial role in achieving this objective.
