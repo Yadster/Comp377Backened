@@ -1,0 +1,43 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Python ---
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+comp377-ai-agent/Backend/venv/
+
+# Env & secrets
+comp377-ai-agent/Backend/.env
+*.env
+.env.*
+!.env.template
+!comp377-ai-agent/Backend/.env.template
+
+# RAG artifacts (rebuildable)
+comp377-ai-agent/Backend/faiss_index/
+
+# Optional: keep private if docs contain sensitive info
+# comp377-ai-agent/Backend/data/
+
+# --- Frontend (Node) ---
+comp377-ai-agent/Frontend/frontend/node_modules/
+comp377-ai-agent/Frontend/frontend/dist/
+comp377-ai-agent/Frontend/frontend/.env*
+
+# --- Tools / caches ---
+.coverage
+coverage/
+.pytest_cache/
+.mypy_cache/
+*.log
+logs/
