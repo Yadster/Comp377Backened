@@ -16,18 +16,15 @@ Thumbs.db
 venv/
 comp377-ai-agent/Backend/venv/
 
-# Env & secrets
+# Env
 comp377-ai-agent/Backend/.env
 *.env
 .env.*
 !.env.template
 !comp377-ai-agent/Backend/.env.template
 
-# RAG artifacts (rebuildable)
+# RAG artifacts
 comp377-ai-agent/Backend/faiss_index/
-
-# Optional: keep private if docs contain sensitive info
-# comp377-ai-agent/Backend/data/
 
 # --- Frontend (Node) ---
 comp377-ai-agent/Frontend/frontend/node_modules/

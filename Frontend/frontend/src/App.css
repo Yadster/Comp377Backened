@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; }
+.container { max-width: 900px; margin: 0 auto; padding: 16px; }
+header { display: flex; align-items: baseline; gap: 12px; }
+header h1 { margin: 0; font-size: 24px; }
+header .sub { color: #888; }
+.messages { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.msg { display: flex; }
+.msg.user { justify-content: flex-end; }
+.bubble { padding: 10px 12px; border-radius: 12px; max-width: 70ch; }
+.msg.user .bubble { background: #2563eb; color: white; }
+.msg.assistant .bubble { background: #e5e7eb; color: #111; }
+.answerBlock { margin-top: 16px; border-top: 1px solid #e5e7eb; padding-top: 12px; }
+.answer { white-space: pre-wrap; line-height: 1.5; }
+.sources { margin-top: 12px; }
+.sources h4 { margin-bottom: 6px; }
+.sources ul { margin: 0; padding-left: 18px; }
+.followups { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.chip { border: 1px solid #ddd; padding: 6px 10px; border-radius: 999px; background: #fff; cursor: pointer; }
+.chip:hover { background: #f7f7f7; }
+.spacer { height: 20px; }
+.inputDock { position: sticky; bottom: 0; background: transparent; backdrop-filter: blur(8px); }
+.inputRow { display: flex; gap: 8px; padding: 8px 0; }
+.inputRow textarea { flex: 1; resize: none; padding: 10px; border-radius: 8px; border: 1px solid #ddd; }
+.inputRow button { padding: 10px 14px; border-radius: 8px; border: 1px solid #2563eb; background: #2563eb; color: white; cursor: pointer; }
+.inputRow button:disabled { opacity: 0.6; cursor: not-allowed; }
+.hint { color: #777; margin: 0; }
